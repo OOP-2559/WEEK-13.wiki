@@ -128,5 +128,4 @@
 <p>Sets the capacity to the actual number of elements in the SortedList.</p></td>
 </tr>
 </tbody></table>
-<h2>Example</h2>
-
+ 
